@@ -25,6 +25,17 @@ RAG • LLM Applications • LangChain • Vector Search • AI-assisted CloudOp
 
 ---
 
+## 🔬 Applied AI & Software Engineering
+
+### ⚡ Energy Storage Optimization Platform
+[View Repository](https://github.com/rishitha-cloud201/Energy-Storage-Repository-platform)
+
+An independent, AI-assisted research project exploring battery dispatch using mixed-integer optimization, synthetic electricity prices, scenario analysis and a FastAPI/React application. Backend tests and frontend builds run in GitHub Actions. The GAMS/SAS reference examples are illustrative and not validated in CI.
+
+`Python` `SciPy` `Optimization` `Monte Carlo` `FastAPI` `React` `Docker`
+
+---
+
 ## 🚀 Featured Engineering Projects
 
 ### 🛠️ Developer Platform — Golden Path
