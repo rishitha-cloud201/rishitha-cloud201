@@ -9,14 +9,19 @@ I care about clear interfaces, reproducible tests, good operational practices an
 ## Featured projects
 
 ### [Energy Storage Optimization Platform](https://github.com/rishitha-cloud201/Energy-Storage-Repository-platform)
-**Python · FastAPI · SciPy MILP · NumPy · React · TypeScript · PostgreSQL · Docker**
+**Python · C# / .NET 8 · FastAPI · SciPy MILP · React · TypeScript · PostgreSQL · Docker**
 
-An independent research application that explores battery charge/discharge decisions under power, capacity and efficiency constraints, with synthetic electricity prices and Monte Carlo revenue scenarios. Backend tests and frontend builds are automated; more integration coverage is under review. **Synthetic market data, not a trading forecast or a production deployment.**
+An independent research application that explores battery charge/discharge decisions under power, capacity and efficiency constraints, with synthetic electricity prices and Monte Carlo revenue scenarios. Includes chronological price backtesting, a C# gateway and solver-generated CSV exports for SAS analysis, plus a GAMS reference model. [Five CI jobs passed](https://github.com/rishitha-cloud201/Energy-Storage-Repository-platform/actions/runs/48826009990), including gateway, database and full Docker stack integration. SAS and GAMS runtime validation is pending. **Synthetic market data, not a trading forecast or a production deployment.**
 
 ### [AI RAG Knowledge Assistant](https://github.com/rishitha-cloud201/ai-rag-knowledge-assistant)
 **Python · FastAPI · ChromaDB · Sentence Transformers · OpenAI API**
 
 Upload documents, index passages for semantic search and ask source-grounded questions through REST endpoints. Supports local retrieval output when an API key is not configured. Focus areas include document ingestion, embeddings, retrieval and API validation.
+
+### [AgentOps AI Reliability Platform](https://github.com/rishitha-cloud201/Agentops-ai-reliability-platform-)
+**Active development · Python · FastAPI · Policy evaluation**
+
+An AI-assisted engineering lab for constrained tool execution, evidence tracking and evaluation. The offline policy harness and initial CI checks pass; live LLM orchestration, MCP and authenticated approvals are planned.
 
 ### [Developer Platform Golden Path](https://github.com/rishitha-cloud201/developer-platform-golden-path)
 **Azure · Terraform · Python · Docker · GitHub Actions**
@@ -35,7 +40,7 @@ Infrastructure and deployment configuration demonstrating an EKS-oriented GitOps
 
 ## Technical interests
 
-- **Software development:** Python, REST APIs, FastAPI, TypeScript, automated testing, SQL
+- **Software development:** Python, C# / ASP.NET Core, REST APIs, FastAPI, TypeScript, automated testing, SQL
 - **Applied AI and analytics:** RAG, vector search, simulation, mathematical optimization, R
 - **Engineering platforms:** Azure, AWS, Terraform, Kubernetes, Docker, CI/CD, observability
 - **Currently learning:** robust evaluation of AI-enabled applications, deployment validation and statistical modeling
